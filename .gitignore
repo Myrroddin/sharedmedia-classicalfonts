@@ -6,6 +6,7 @@
 .release/
 release/
 dist/
+/output/
 
 # Packaged archives
 *.zip
